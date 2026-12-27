@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>FitTrack — Mobile Design</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' rx='12' fill='%230B1D36'/><text x='20' y='27' text-anchor='middle' font-size='18' fill='%23C6F135' font-family='sans-serif'>F</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="stage">
+    <p class="stage-label">FitTrack · phone design · 390 × 844</p>
+    <div class="phone" id="phone">
+      <div class="status-bar" aria-hidden="true">
+        <span>9:41</span>
+        <span class="status-icons">
+          <i></i><i></i><i></i>
+        </span>
+      </div>
+
+      <main>
+        <p class="sample-chip">Sample fitness data for this design preview</p>
+
+        <section class="screen is-visible" id="screen-home" aria-label="Home">
+          <header class="hero">
+            <div>
+              <p class="kicker">Sunday session</p>
+              <h1>Keep moving,<br />Jordan</h1>
+            </div>
+            <div class="streak-pill">12 day streak</div>
+          </header>
+
+          <div class="metric-grid">
+            <article class="metric-card lime">
+              <p>Daily steps</p>
+              <strong>8,420</strong>
+              <span>Goal 10,000</span>
+              <div class="meter"><i style="width:84%"></i></div>
+              <p class="remain">1,580 steps to goal</p>
+            </article>
+            <article class="metric-card">
+              <p>Calories</p>
+              <strong>612</strong>
+              <span>kcal burned</span>
+            </article>
+            <article class="metric-card">
+              <p>Workout</p>
+              <strong>46</strong>
+              <span>minutes today</span>
+            </article>
+          </div>
+
+          <article class="chart-card">
+            <div class="card-head">
+              <h2>Weekly progress</h2>
+              <span>Steps</span>
+            </div>
+            <div class="bars" id="home-bars" aria-label="Weekly step chart"></div>
+            <p class="chart-note">Best day: Saturday · 11,240 steps</p>
+          </article>
+
+          <article class="next-card">
+            <div>
+              <p class="kicker light">Up next</p>
+              <h2>Lower body power</h2>
+              <p>32 min · 6 exercises · Intermediate</p>
+            </div>
+            <button class="lime-btn" type="button" data-go="workouts">Start</button>
+          </article>
+        </section>
+
+        <section class="screen" id="screen-workouts" aria-label="Workouts">
+          <header class="page-head">
+            <p class="kicker">Train</p>
+            <h1>Workouts</h1>
+          </header>
+
+          <div class="category-row" id="category-row" role="tablist" aria-label="Workout categories"></div>
+          <div class="exercise-list" id="exercise-list"></div>
+        </section>
+
+        <section class="screen" id="screen-progress" aria-label="Progress">
+          <header class="page-head">
+            <p class="kicker">This week</p>
+            <h1>Progress</h1>
+          </header>
+
+          <article class="calendar-card">
+            <div class="card-head">
+              <h2>Weekly calendar</h2>
+              <span>Dec 21–27</span>
+            </div>
+            <div class="week-grid" id="week-grid"></div>
+            <p class="chart-note" id="day-note">Sunday · Lower body power · 46 min</p>
+          </article>
+
+          <article class="chart-card">
+            <div class="card-head">
+              <h2>Calories burned</h2>
+              <span>7 days</span>
+            </div>
+            <div class="bars compact" id="progress-bars" aria-label="Weekly calorie chart"></div>
+          </article>
+
+          <div class="stat-row">
+            <article>
+              <strong>4</strong>
+              <span>workouts</span>
+            </article>
+            <article>
+              <strong>186</strong>
+              <span>minutes</span>
+            </article>
+            <article>
+              <strong>2.4k</strong>
+              <span>kcal</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="screen" id="screen-profile" aria-label="Profile">
+          <header class="profile-hero">
+            <div class="avatar">JR</div>
+            <div>
+              <p class="kicker light">Member</p>
+              <h1>Jordan Reed</h1>
+              <p>Goal: build strength · 4 days / week</p>
+            </div>
+          </header>
+
+          <div class="profile-stats">
+            <article><strong>68.4</strong><span>kg</span></article>
+            <article><strong>178</strong><span>cm</span></article>
+            <article><strong>21.6</strong><span>BMI</span></article>
+          </div>
+
+          <article class="goal-card">
+            <h2>Weekly targets</h2>
+            <ul>
+              <li><span>Steps</span><strong>10,000 / day</strong></li>
+              <li><span>Active minutes</span><strong>180 / week</strong></li>
+              <li><span>Workouts</span><strong>4 sessions</strong></li>
+            </ul>
+          </article>
+
+          <article class="goal-card">
+            <h2>Reminders</h2>
+            <ul>
+              <li><span>Morning stretch</span><strong>7:30 AM</strong></li>
+              <li><span>Evening walk</span><strong>7:00 PM</strong></li>
+            </ul>
+          </article>
+        </section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Primary">
+        <button class="nav-btn is-active" type="button" data-screen="home">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1v-9.5z"/></svg>
+          Home
+        </button>
+        <button class="nav-btn" type="button" data-screen="workouts">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9v6M18 9v6M3 10v4M21 10v4M6 12h12"/></svg>
+          Workouts
+        </button>
+        <button class="nav-btn" type="button" data-screen="progress">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>
+          Progress
+        </button>
+        <button class="nav-btn" type="button" data-screen="profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M5 19c1.4-3.2 3.8-4.8 7-4.8S17.6 15.8 19 19"/></svg>
+          Profile
+        </button>
+      </nav>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
